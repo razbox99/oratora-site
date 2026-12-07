@@ -804,4 +804,5 @@
 @media(max-width:860px){.sit{grid-template-columns:1fr}}
 .sit-photo{margin:0 0 4px;border-radius:4px;overflow:hidden}
 .sit-photo img{width:100%;height:auto}
-.sit-offers{align-self:start}
+.sit-offers{align-self:center}
+.sit-photo-left{margin-top:26px;max-width:56ch}
