@@ -79,3 +79,46 @@
   });
   document.getElementById("yr").textContent=new Date().getFullYear();
 })();
+
+// Email links: many visitors have no desktop mail app, so a bare mailto: link
+// does nothing for them. Offer Gmail, Outlook, copy-to-clipboard and the mail app.
+(function(){
+  if(typeof HTMLDialogElement==="undefined") return; // very old browsers keep plain mailto
+  var d=document.createElement("dialog");
+  d.className="mail-dialog";
+  d.setAttribute("aria-labelledby","mail-dialog-title");
+  d.innerHTML=
+    '<button type="button" class="md-close" aria-label="Close">&times;</button>'+
+    '<span class="eyebrow">Get in touch</span>'+
+    '<h3 id="mail-dialog-title">Email us</h3>'+
+    '<p class="md-addr"></p>'+
+    '<div class="md-actions">'+
+      '<a class="btn btn-solid md-gmail" target="_blank" rel="noopener">Open in Gmail</a>'+
+      '<a class="btn btn-ghost md-outlook" target="_blank" rel="noopener">Open in Outlook</a>'+
+      '<button type="button" class="btn btn-ghost md-copy">Copy email address</button>'+
+    '</div>'+
+    '<a class="md-app">Use my computer’s email app</a>';
+  document.body.appendChild(d);
+  var copyBtn=d.querySelector(".md-copy");
+  d.querySelector(".md-close").addEventListener("click",function(){d.close()});
+  d.addEventListener("click",function(e){if(e.target===d)d.close()}); // click outside
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');
+    if(!a||d.contains(a)) return;
+    e.preventDefault();
+    var m=a.getAttribute("href").match(/^mailto:([^?]+)(?:\?subject=(.*))?$/);
+    var to=decodeURIComponent(m[1]), su=m[2]?decodeURIComponent(m[2]):"";
+    var q=encodeURIComponent;
+    d.querySelector(".md-addr").textContent=to;
+    d.querySelector(".md-gmail").href="https://mail.google.com/mail/?view=cm&fs=1&to="+q(to)+(su?"&su="+q(su):"");
+    d.querySelector(".md-outlook").href="https://outlook.office.com/mail/deeplink/compose?to="+q(to)+(su?"&subject="+q(su):"");
+    d.querySelector(".md-app").href=a.getAttribute("href");
+    copyBtn.textContent="Copy email address";
+    copyBtn.onclick=function(){
+      var done=function(){copyBtn.textContent="Copied ✓"};
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(to).then(done,function(){})}
+      else{var r=document.createRange();r.selectNodeContents(d.querySelector(".md-addr"));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");done()}catch(_){}}
+    };
+    d.showModal();
+  });
+})();

@@ -744,3 +744,16 @@
   .hero-photo{max-width:340px}
   .hero-split .hero-photo{order:0}
 }
+
+/* ---------- email chooser dialog ---------- */
+.mail-dialog{margin:auto;width:min(440px,calc(100vw - 32px));border:1px solid var(--hairline);border-radius:4px;background:var(--ink-2);color:var(--on-ink);padding:34px 30px 28px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.mail-dialog::backdrop{background:rgba(10,16,14,.72);backdrop-filter:blur(3px)}
+.mail-dialog h3{font-size:30px;margin:14px 0 6px}
+.mail-dialog .md-addr{font-family:"Bricolage Grotesque",sans-serif;font-size:19px;color:var(--brass);margin-bottom:24px;user-select:all;word-break:break-all}
+.mail-dialog .md-actions{display:flex;flex-direction:column;gap:10px}
+.mail-dialog .md-actions .btn{text-align:center;padding:14px 20px;font-size:15px}
+.mail-dialog button.btn{font-family:"Hanken Grotesk",sans-serif}
+.mail-dialog .md-app{display:inline-block;margin-top:18px;font-size:13px;color:var(--on-ink-muted);text-decoration:underline;text-underline-offset:3px}
+.mail-dialog .md-app:hover{color:var(--on-ink)}
+.mail-dialog .md-close{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--on-ink-muted);font-size:28px;line-height:1;cursor:pointer;padding:4px 8px}
+.mail-dialog .md-close:hover{color:var(--on-ink)}
