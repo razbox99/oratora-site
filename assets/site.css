@@ -1,0 +1,732 @@
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-italic-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-italic-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-italic-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-italic-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-italic-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-italic-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/fraunces-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-cyrillic-ext.woff2") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-vietnamese.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Hanken Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/hanken-grotesk-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+  :root{
+    --ink:#15211d;
+    --ink-2:#1b2925;
+    --ink-3:#22332d;
+    --ivory:#f3efe6;
+    --ivory-2:#eae3d4;
+    --brass:#bd8c3e;
+    --brass-bright:#d6a850;
+    --sage:#9fb3a8;
+    --on-ink:#ece7da;
+    --on-ink-muted:#a6b1a9;
+    --on-ivory:#1a2520;
+    --on-ivory-muted:#5b6a61;
+    --hairline:rgba(189,140,62,.28);
+    --maxw:1180px;
+    --pad:clamp(20px,5vw,64px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink);
+    color:var(--on-ink);
+    font-family:"Hanken Grotesk",system-ui,sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--brass);color:var(--ink)}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;line-height:1.02;letter-spacing:-.025em}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+  .eyebrow{
+    font-size:12px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--brass);display:inline-flex;align-items:center;gap:12px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--brass);display:inline-block}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(21,33,29,.82);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(189,140,62,.16);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:"Bricolage Grotesque",sans-serif;font-size:22px;font-weight:600;letter-spacing:.02em}
+  .wordmark{
+    font-family:"Fraunces",Georgia,"Times New Roman",serif;
+    font-optical-sizing:none;font-variation-settings:"opsz" 144;
+    display:inline-flex;align-items:baseline;white-space:nowrap;
+    line-height:1;color:var(--ivory);font-weight:600;font-size:30px;letter-spacing:.005em;
+  }
+  .wordmark .wm-init{color:var(--brass)}
+  .wordmark .wm-global{
+    font-style:italic;font-weight:400;font-size:.72em;
+    margin-left:.32em;letter-spacing:.01em;
+  }
+  .brand .logo{height:30px;width:auto;display:block}
+  .brand-sub{font-family:"Bricolage Grotesque",sans-serif;font-style:normal;font-weight:400;font-size:16px;color:var(--brass);letter-spacing:.01em}
+  .navlinks{display:flex;align-items:center;gap:30px}
+  .navlinks a{font-size:14px;color:var(--on-ink-muted);font-weight:500;transition:color .2s}
+  .navlinks a:hover{color:var(--on-ink)}
+  .navlinks a.btn-solid,.navlinks a.btn-solid:hover{color:var(--ink)}
+  .btn{
+    display:inline-block;font-family:"Hanken Grotesk";font-size:14px;font-weight:600;
+    letter-spacing:.02em;padding:11px 20px;border-radius:2px;cursor:pointer;
+    transition:transform .2s,background .2s,color .2s,border-color .2s;
+  }
+  .btn-solid{background:var(--brass);color:var(--ink);border:1px solid var(--brass)}
+  .btn-solid:hover{background:var(--brass-bright);border-color:var(--brass-bright);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--on-ink);border:1px solid rgba(236,231,218,.34)}
+  .btn-ghost:hover{border-color:var(--brass);color:var(--brass)}
+  .btn-dark{background:var(--ink);color:var(--ivory);border:1px solid var(--ink)}
+  .btn-dark:hover{background:var(--ink-3);transform:translateY(-1px)}
+  .nav .btn{padding:9px 16px}
+  .menu-toggle{display:none}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:clamp(52px,7.5vh,96px) 0 clamp(46px,6vh,74px);overflow:hidden}
+  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr;gap:30px;max-width:920px}
+  .hero h1{
+    font-size:clamp(46px,8.4vw,104px);
+    font-weight:500;margin-top:14px;
+  }
+  .hero h1 em{font-style:normal;color:var(--brass);font-weight:700}
+  .hero .lede{
+    font-size:clamp(18px,2.1vw,22px);color:var(--on-ink-muted);max-width:640px;line-height:1.5;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px}
+  .hero-cta .btn{padding:15px 28px;font-size:15px;white-space:nowrap}
+
+  /* voice waveform canvas */
+  .voice{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.95;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 11%,#000 89%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 11%,#000 89%,transparent)}
+  @media(prefers-reduced-motion:reduce){
+    canvas{display:none}
+  }
+
+  /* ---------- proposition ---------- */
+  .prop{padding:clamp(60px,9vh,110px) 0;border-top:1px solid rgba(189,140,62,.14)}
+  .prop-head{max-width:760px;margin-bottom:48px}
+  .prop-head h2{font-size:clamp(30px,4.6vw,52px);margin-top:18px}
+  .prop-head h2 em{font-style:normal;color:var(--brass);font-weight:700}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .duo-card{
+    border:1px solid rgba(189,140,62,.22);border-radius:4px;padding:38px 34px;
+    background:linear-gradient(180deg,rgba(189,140,62,.05),transparent);
+    transition:border-color .25s,transform .25s;
+  }
+  .duo-card:hover{border-color:var(--brass);transform:translateY(-3px)}
+  .duo-card .num{font-family:"Bricolage Grotesque",sans-serif;font-style:normal;color:var(--brass);font-size:18px}
+  .duo-card h3{font-size:27px;margin:14px 0 14px}
+  .duo-card p{color:var(--on-ink-muted);font-size:16px;margin-bottom:22px}
+  .duo-card .more{font-size:14px;font-weight:600;color:var(--brass);letter-spacing:.02em}
+  .duo-card .more span{transition:margin .2s}
+  .duo-card:hover .more span{margin-left:6px}
+
+  /* ---------- shift / why now ---------- */
+  .shift{padding:clamp(58px,9vh,108px) 0;border-top:1px solid rgba(189,140,62,.14)}
+  .shift-lead{font-size:clamp(32px,5.4vw,66px);font-weight:500;margin-top:18px;max-width:15ch}
+  .shift-lead em{font-style:normal;color:var(--brass);font-weight:700}
+  .forces{display:grid;grid-template-columns:repeat(auto-fit,minmax(162px,1fr));gap:14px;margin:42px 0 50px}
+  .force{border:1px solid var(--hairline);border-radius:4px;padding:20px 18px;background:var(--ink-2);display:flex;flex-direction:column;gap:14px;min-height:120px;transition:border-color .2s,transform .2s}
+  .force:hover{border-color:var(--brass);transform:translateY(-3px)}
+  .force .fi{font-family:"Bricolage Grotesque",sans-serif;color:var(--brass);font-size:13px;letter-spacing:.08em}
+  .force .fl{font-family:"Bricolage Grotesque",sans-serif;font-size:18px;font-weight:600;line-height:1.18;letter-spacing:-.01em;margin-top:auto}
+  .shift-close{max-width:60ch}
+  .shift-close p{font-size:18px;line-height:1.62;color:var(--on-ink)}
+  .shift-close p em{font-style:normal;color:var(--brass);font-weight:700}
+
+  /* ---------- speakers ---------- */
+  .speakers{background:var(--ivory);color:var(--on-ivory);padding:clamp(64px,9vh,116px) 0}
+  .speakers .eyebrow{color:#a8762a}
+  .speakers .eyebrow::before{background:#a8762a}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-bottom:50px}
+  .sec-head h2{font-size:clamp(30px,4.6vw,52px);margin-top:18px;max-width:14ch}
+  .sec-head p{color:var(--on-ivory-muted);max-width:38ch;font-size:16px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 24px}
+  .card{display:flex;flex-direction:column;group:card}
+  .card .ph{
+    position:relative;aspect-ratio:4/5;border-radius:4px;overflow:hidden;
+    background:var(--ink-2);
+  }
+  .card .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(1.02) sepia(.42) saturate(.85) hue-rotate(-8deg);transition:transform .6s ease,filter .45s}
+  .card:hover .ph img{transform:scale(1.05);filter:grayscale(0) contrast(1.02) sepia(0) saturate(1)}
+  /* touch devices have no hover — show photos in full colour by default */
+  @media (hover:none){
+    .card .ph img{filter:grayscale(0) contrast(1.02) sepia(0) saturate(1)}
+  }
+  .card .ph .fallback{
+    position:absolute;inset:0;display:none;align-items:center;justify-content:center;
+    font-family:"Bricolage Grotesque",sans-serif;font-size:42px;color:var(--brass);background:var(--ink-2);
+  }
+  .card .nm{font-family:"Bricolage Grotesque",sans-serif;font-size:21px;font-weight:600;margin-top:16px;color:var(--on-ivory)}
+  .card .nm .obe{font-size:13px;color:#a8762a;font-style:normal;font-weight:500}
+  .tags{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:8px}
+  .tag{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#8a6a2e;background:rgba(168,118,42,.1);padding:4px 9px;border-radius:2px}
+  .card .bio{font-size:14.5px;color:var(--on-ivory-muted);margin-top:12px;line-height:1.5;flex:1}
+  .card .link{font-size:13px;font-weight:600;color:#a8762a;margin-top:14px;letter-spacing:.02em}
+  .card .link span{transition:margin .2s}
+  .card:hover .link span{margin-left:5px}
+
+  /* ---------- standard ---------- */
+  .standard{background:var(--ivory-2);color:var(--on-ivory);padding:clamp(56px,8vh,96px) 0}
+  .standard .eyebrow{color:#a8762a}
+  .standard .eyebrow::before{background:#a8762a}
+  .std-grid{display:grid;grid-template-columns:0.9fr 1.4fr;gap:48px;align-items:start;margin-top:18px}
+  .std-grid h2{font-size:clamp(28px,4vw,46px)}
+  .principles{display:grid;gap:2px}
+  .principle{padding:26px 4px;border-top:1px solid rgba(26,37,32,.16);display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:baseline}
+  .principle:last-child{border-bottom:1px solid rgba(26,37,32,.16)}
+  .principle .k{font-family:"Bricolage Grotesque",sans-serif;font-style:normal;color:#a8762a;font-size:17px}
+  .principle h3{font-family:"Bricolage Grotesque",sans-serif;font-size:22px;font-weight:600;margin-bottom:6px}
+  .principle p{color:var(--on-ivory-muted);font-size:15.5px}
+
+  /* ---------- gravitas ---------- */
+  .gravitas{padding:clamp(66px,10vh,120px) 0;position:relative;overflow:hidden}
+  .gravitas::after{content:"";position:absolute;top:-30%;right:-10%;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(189,140,62,.14),transparent 65%);pointer-events:none}
+  .grav-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(34px,5vw,70px);align-items:center;position:relative;z-index:2}
+  .grav-photo{position:relative}
+  .grav-photo .frame{aspect-ratio:4/5;border-radius:0;overflow:hidden;background:var(--ink);border:none}
+  .grav-photo .frame img{width:100%;height:100%;object-fit:cover;object-position:center top}
+  .grav-photo .frame .fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-family:"Bricolage Grotesque",sans-serif;font-size:60px;color:var(--brass)}
+  .grav-photo .cap{margin-top:16px;font-size:13px;color:var(--on-ink-muted);letter-spacing:.04em}
+  .grav-photo .cap b{color:var(--on-ink);font-weight:600}
+  .coach-scene{position:relative;margin:clamp(48px,7vh,86px) 0 0;height:clamp(280px,44vw,540px);overflow:hidden;border-top:1px solid rgba(189,140,62,.18);border-bottom:1px solid rgba(189,140,62,.18)}
+  .coach-scene img{width:100%;height:100%;object-fit:cover;object-position:center 36%;filter:grayscale(.18) contrast(1.02);display:block}
+  .coach-scene::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(21,33,29,.5),transparent 24%,transparent 52%,rgba(21,33,29,.86)),linear-gradient(90deg,var(--ink),transparent 11%)}
+  .coach-scene figcaption{position:absolute;left:var(--pad);bottom:clamp(18px,3.4vw,32px);z-index:2;max-width:44ch;font-size:13px;letter-spacing:.04em;line-height:1.5;color:var(--on-ink-muted)}
+  .coach-scene figcaption b{color:var(--on-ink);font-weight:600}
+  .grav-body h2{font-size:clamp(32px,5vw,58px);margin:18px 0 6px}
+  .grav-body .tagline{font-family:"Bricolage Grotesque",sans-serif;font-style:normal;font-size:clamp(19px,2.4vw,24px);color:var(--brass);margin-bottom:26px}
+  .grav-body p{color:var(--on-ink-muted);font-size:16px;margin-bottom:16px;max-width:60ch}
+  .grav-body p strong{color:var(--on-ink);font-weight:600}
+  .services{display:flex;flex-wrap:wrap;gap:9px;margin:26px 0 30px}
+  .service{font-size:13px;font-weight:600;letter-spacing:.02em;border:1px solid rgba(189,140,62,.34);color:var(--on-ink);padding:8px 14px;border-radius:2px;transition:background .2s,color .2s}
+  .service:hover{background:var(--brass);color:var(--ink);border-color:var(--brass)}
+
+  .quote{
+    margin-top:54px;border-top:1px solid rgba(189,140,62,.2);padding-top:40px;
+    display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;position:relative;z-index:2;
+  }
+  .quote .mark{font-family:"Bricolage Grotesque",sans-serif;font-size:90px;line-height:.6;color:var(--brass);font-style:normal}
+  .quote blockquote{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(20px,2.7vw,29px);font-weight:400;line-height:1.34;color:var(--on-ink);max-width:24ch}
+  .quote .by{margin-top:20px;font-family:"Hanken Grotesk";font-size:14px;color:var(--on-ink-muted)}
+  .quote .by b{color:var(--brass);font-weight:600;display:block;font-size:15px}
+  .quotes-head{max-width:1080px;margin:54px auto 28px;border-top:1px solid rgba(189,140,62,.2);padding-top:40px;text-align:center;position:relative;z-index:2}
+  .quote-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1080px;margin:0 auto;position:relative;z-index:2}
+  .quote-secondary{padding:26px 28px;border-left:2px solid var(--brass);background:linear-gradient(90deg,rgba(189,140,62,.06),transparent)}
+  .quote-secondary .text{font-family:"Bricolage Grotesque",sans-serif;font-style:normal;font-size:clamp(16px,1.6vw,19px);line-height:1.42;color:var(--on-ink)}
+  .quote-secondary .by{margin-top:14px;font-family:"Hanken Grotesk";font-size:13px;color:var(--on-ink-muted)}
+  .quote-secondary .by b{color:var(--brass);font-weight:600;display:block;font-size:14px}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--ivory);color:var(--on-ivory);padding:clamp(64px,9vh,116px) 0}
+  .contact .eyebrow{color:#a8762a}
+  .contact .eyebrow::before{background:#a8762a}
+  .contact-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end;margin-top:18px}
+  .contact h2{font-size:clamp(34px,6vw,72px);line-height:1}
+  .contact h2 em{font-style:normal;color:#a8762a;font-weight:700}
+  .contact .sub{color:var(--on-ivory-muted);font-size:18px;margin-top:20px;max-width:46ch}
+  .contact-actions{display:flex;flex-direction:column;gap:14px}
+  .contact-actions .btn{text-align:center;padding:16px 22px;font-size:15px}
+  .contact-actions .line{font-size:14px;color:var(--on-ivory-muted)}
+  .contact-actions .line a{color:#a8762a;font-weight:600}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink);padding:54px 0 40px;border-top:1px solid rgba(189,140,62,.16)}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+  .foot .brand{font-size:20px}
+  .foot .brand .logo{height:26px}
+  .foot .brand-sub{font-size:14px}
+  .foot p{font-size:13px;color:var(--on-ink-muted)}
+  .foot .foot-tag{font-size:18px;color:var(--on-ink)}
+  .foot .links{display:flex;gap:24px}
+  .foot .links a{font-size:13px;color:var(--on-ink-muted);transition:color .2s}
+  .foot .links a:hover{color:var(--brass)}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:920px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .std-grid,.grav-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+    .grav-photo{max-width:380px}
+    .contact-grid{align-items:start}
+    .quote-row{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:680px){
+    .duo{grid-template-columns:1fr}
+    .navlinks{display:none}
+    .navlinks.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--ink-2);padding:20px var(--pad);gap:18px;border-bottom:1px solid var(--hairline)}
+    .navlinks.open .btn{align-self:flex-start}
+    .menu-toggle{display:inline-flex;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:6px}
+    .menu-toggle span{width:24px;height:2px;background:var(--on-ink);display:block}
+    .quote{grid-template-columns:1fr;gap:8px}
+    .quote-row{grid-template-columns:1fr}
+    .quote .mark{font-size:60px}
+    .principle{grid-template-columns:1fr;gap:8px}
+  }
+  @media(max-width:430px){
+    .grid{grid-template-columns:1fr}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+  /* ---------- coaching types ---------- */
+  .coaching-types{margin-top:clamp(56px,8vh,96px);position:relative;z-index:2}
+  .coaching-types .ct-head{text-align:center;max-width:700px;margin:0 auto 40px}
+  .coaching-types .ct-head h2{font-size:clamp(26px,3.8vw,42px);margin-top:16px}
+  .ct-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .ct-card{border:1px solid rgba(189,140,62,.22);border-radius:4px;padding:38px 34px;background:linear-gradient(180deg,rgba(189,140,62,.05),transparent);transition:border-color .25s,transform .25s}
+  .ct-card:hover{border-color:var(--brass);transform:translateY(-3px)}
+  .ct-card .ct-num{font-family:"Bricolage Grotesque",sans-serif;font-style:normal;color:var(--brass);font-size:18px}
+  .ct-card h3{font-family:"Bricolage Grotesque",sans-serif;font-size:24px;font-weight:600;margin:14px 0 12px;color:var(--on-ink)}
+  .ct-card p{color:var(--on-ink-muted);font-size:15px;margin-bottom:20px;line-height:1.55}
+  .ct-meta{margin-top:20px;border-top:1px solid rgba(189,140,62,.18);padding-top:18px}
+  .ct-meta .ct-label{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--on-ink-muted);margin-bottom:4px}
+  .ct-meta .ct-value{font-family:"Bricolage Grotesque",sans-serif;font-size:15px;font-weight:600;color:var(--on-ink);margin-bottom:14px}
+  @media(max-width:980px){.ct-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:780px){.ct-grid{grid-template-columns:1fr}}
+
+  .bookideas{margin-top:clamp(48px,7vh,82px);position:relative;z-index:2}
+  .bookideas .bi-head{text-align:center;max-width:700px;margin:0 auto 36px}
+  .bookideas .bi-head h2{font-size:clamp(26px,3.8vw,42px);margin-top:16px}
+  .bi-list{max-width:880px;margin:0 auto;border-top:1px solid rgba(189,140,62,.22)}
+  .bi-item{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:baseline;padding:22px 6px;border-bottom:1px solid rgba(189,140,62,.22);transition:padding-left .25s,background .25s}
+  .bi-item:hover{padding-left:16px;background:linear-gradient(90deg,rgba(189,140,62,.06),transparent)}
+  .bi-item .n{font-family:"Bricolage Grotesque",sans-serif;font-style:normal;font-size:clamp(22px,3vw,32px);color:var(--brass);line-height:1;min-width:1.5em}
+  .bi-item p{font-family:"Bricolage Grotesque",sans-serif;font-weight:500;font-size:clamp(18px,2.3vw,25px);line-height:1.32;color:var(--on-ink)}
+  .bi-item .detail{font-family:"Hanken Grotesk",sans-serif;font-weight:400;font-size:clamp(16px,1.9vw,19px);line-height:1.5;color:var(--on-ink-muted);margin-top:10px}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+
+/* ---------- two-page split ---------- */
+.hero + .gravitas{border-top:1px solid rgba(189,140,62,.14)}
+.crosslink{padding:clamp(48px,7vh,84px) 0;border-top:1px solid rgba(189,140,62,.14)}
+.crosslink .duo-card{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap}
+.crosslink .duo-card h3{margin-top:10px}
+.crosslink .duo-card p{margin-bottom:0;max-width:60ch}
+.navlinks a[aria-current="page"]{color:var(--on-ink)}

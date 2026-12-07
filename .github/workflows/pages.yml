@@ -26,7 +26,7 @@ jobs:
       - name: Package site files only
         run: |
           mkdir _site
-          cp index.html _site/
+          cp -r index.html speakers assets _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

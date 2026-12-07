@@ -1,7 +1,23 @@
 # Oratora Global website
 
-Single-page static site (`index.html`). Pushing to `main` redeploys it to GitHub Pages automatically.
+Static site with two pages. Pushing to `main` redeploys it to GitHub Pages automatically (about a minute).
 
-To change the site: edit `index.html` on GitHub (pencil icon) and commit. It goes live in about a minute.
+| Page | File | Live address |
+|---|---|---|
+| Ana Moraru, communication coaching | `index.html` | oratora.co.uk |
+| Speaker bureau | `speakers/index.html` | oratora.co.uk/speakers/ |
 
-<!-- push access test 2026-12-07T07:07Z -->
+Shared files:
+
+- `assets/site.css`: all styling for both pages
+- `assets/site.js`: hero spotlight animation, mobile menu, footer year
+- `assets/fonts/`: web fonts
+- `assets/img/`: Ana's photos, plus one photo per speaker in `assets/img/speakers/`
+
+## Common edits
+
+- **Change text:** open the page's HTML file on GitHub, click the pencil icon, edit the words, commit.
+- **Add a speaker:** in `speakers/index.html`, copy one `<a class="card" ...> ... </a>` block, change the name, tags, bio, website and photo path, and upload the photo to `assets/img/speakers/` (portrait, roughly 4:5).
+- **Remove a speaker:** delete their `<a class="card"> ... </a>` block.
+
+Use paths that start with `/` (for example `/assets/img/...`) so they work on both pages.
