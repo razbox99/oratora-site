@@ -730,3 +730,15 @@
 .crosslink .duo-card h3{margin-top:10px}
 .crosslink .duo-card p{margin-bottom:0;max-width:60ch}
 .navlinks a[aria-current="page"]{color:var(--on-ink)}
+
+/* ---------- Ana page: portrait in the hero ---------- */
+.hero-split{max-width:var(--maxw);grid-template-columns:1.25fr .75fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hero-split .hero-text{display:grid;gap:30px}
+.hero-ana h1{font-size:clamp(46px,7.2vw,96px)}
+.hero-photo .frame{position:relative}
+.hero-photo .cap a{color:var(--brass);font-weight:600}
+.grav-solo{grid-template-columns:1fr;max-width:860px}
+@media(max-width:920px){
+  .hero-split{grid-template-columns:1fr}
+  .hero-photo{max-width:340px}
+}
