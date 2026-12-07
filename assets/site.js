@@ -104,7 +104,7 @@
   d.addEventListener("click",function(e){if(e.target===d)d.close()}); // click outside
   document.addEventListener("click",function(e){
     var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');
-    if(!a||d.contains(a)||a.classList.contains("btn")) return; // buttons open the enquiry form instead
+    if(!a||d.contains(a)||a.classList.contains("btn")||a.classList.contains("js-enquire")) return; // these open the enquiry form instead
     e.preventDefault();
     var m=a.getAttribute("href").match(/^mailto:([^?]+)(?:\?subject=(.*))?$/);
     var to=decodeURIComponent(m[1]), su=m[2]?decodeURIComponent(m[2]):"";
@@ -170,18 +170,18 @@
   });
   function showError(msg){err.textContent=msg;err.hidden=false}
   document.addEventListener("click",function(e){
-    var a=e.target.closest&&e.target.closest('a.btn[href^="mailto:"]');
+    var a=e.target.closest&&e.target.closest('a.btn[href^="mailto:"], a.js-enquire');
     if(!a||d.contains(a)) return;
     e.preventDefault();
     var m=a.getAttribute("href").match(/subject=([^&]*)/);
     var subject=m?decodeURIComponent(m[1]):"Website enquiry";
-    var speaker=/speaker/i.test(subject);
-    d.querySelector("#enq-title").textContent=speaker?"Book a speaker":"Work with Ana";
+    var speaker=/speaker/i.test(subject), who=a.getAttribute("data-speaker");
+    d.querySelector("#enq-title").textContent=who?"Enquire about "+who:(speaker?"Book a speaker":"Work with Ana");
     d.querySelector(".enq-lede").textContent=speaker
       ?"Tell us about your event: the audience, the date and what you want people to leave with."
       :"Tell us a little about you and what you are preparing for.";
     f.message.placeholder=speaker?"Event, date, audience size, topics you have in mind":"For example: a keynote in March, media interviews, a team workshop";
-    f.enquiry.value=speaker?"Speaker":"Coaching";
+    f.enquiry.value=who?"Speaker: "+who:(speaker?"Speaker":"Coaching");
     f._subject.value=subject+" from oratora.co.uk";
     err.hidden=true; body.hidden=false; done.hidden=true;
     send.disabled=false; send.textContent="Send";

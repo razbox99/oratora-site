@@ -775,3 +775,9 @@
 .enq-alt a{color:var(--brass);font-weight:600}
 .enq-copy{background:none;border:0;color:var(--on-ink-muted);font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;margin-left:6px}
 .enq-done .btn{margin-top:8px;font-family:"Hanken Grotesk",sans-serif}
+
+/* ---------- services: four formats, static skill tags ---------- */
+.ct-grid-4{grid-template-columns:repeat(2,1fr)}
+@media(max-width:780px){.ct-grid-4{grid-template-columns:1fr}}
+.service{cursor:default}
+.service:hover{background:transparent;color:var(--on-ink);border-color:rgba(189,140,62,.34)}
