@@ -757,3 +757,21 @@
 .mail-dialog .md-app:hover{color:var(--on-ink)}
 .mail-dialog .md-close{position:absolute;top:10px;right:14px;background:none;border:0;color:var(--on-ink-muted);font-size:28px;line-height:1;cursor:pointer;padding:4px 8px}
 .mail-dialog .md-close:hover{color:var(--on-ink)}
+
+/* ---------- enquiry form dialog ---------- */
+.enquiry-dialog{width:min(480px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto}
+.enquiry-dialog .enq-lede{color:var(--on-ink-muted);font-size:15px;margin:0 0 20px}
+.enq-form{display:flex;flex-direction:column;gap:14px}
+.enq-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--on-ink)}
+.enq-form .req{font-weight:400;color:var(--on-ink-muted)}
+.enq-form input,.enq-form textarea{font:inherit;font-size:16px;font-weight:400;color:var(--on-ink);background:var(--ink);border:1px solid rgba(236,231,218,.22);border-radius:2px;padding:11px 12px;resize:vertical}
+.enq-form input:focus,.enq-form textarea:focus{outline:none;border-color:var(--brass)}
+.enq-form textarea::placeholder{color:rgba(166,177,169,.6)}
+.enq-form .btn{margin-top:4px;padding:14px 20px;font-size:15px;font-family:"Hanken Grotesk",sans-serif}
+.enq-form .btn:disabled{opacity:.6;cursor:default;transform:none}
+.enq-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.enq-error{font-size:14px;color:#f0a58f;line-height:1.45}
+.enq-alt{margin-top:18px;font-size:13px;color:var(--on-ink-muted)}
+.enq-alt a{color:var(--brass);font-weight:600}
+.enq-copy{background:none;border:0;color:var(--on-ink-muted);font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;margin-left:6px}
+.enq-done .btn{margin-top:8px;font-family:"Hanken Grotesk",sans-serif}

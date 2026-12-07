@@ -21,3 +21,7 @@ Shared files:
 - **Remove a speaker:** delete their `<a class="card"> ... </a>` block.
 
 Use paths that start with `/` (for example `/assets/img/...`) so they work on both pages.
+
+## Enquiry form
+
+Every "Work with Ana" and "Book a speaker" button opens a short form (name, email, message). It posts to Formspree (`https://formspree.io/f/meakqbrl`, set in `assets/site.js`), which emails each enquiry to hello@oratora.co.uk. A hidden `enquiry` field says whether it came from the coaching page or the speakers page. Submissions also appear in the Formspree dashboard.

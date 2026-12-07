@@ -104,7 +104,7 @@
   d.addEventListener("click",function(e){if(e.target===d)d.close()}); // click outside
   document.addEventListener("click",function(e){
     var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');
-    if(!a||d.contains(a)) return;
+    if(!a||d.contains(a)||a.classList.contains("btn")) return; // buttons open the enquiry form instead
     e.preventDefault();
     var m=a.getAttribute("href").match(/^mailto:([^?]+)(?:\?subject=(.*))?$/);
     var to=decodeURIComponent(m[1]), su=m[2]?decodeURIComponent(m[2]):"";
@@ -120,5 +120,89 @@
       else{var r=document.createRange();r.selectNodeContents(d.querySelector(".md-addr"));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");done()}catch(_){}}
     };
     d.showModal();
+  });
+})();
+
+// Enquiry form: every contact button (a.btn with a mailto: link) opens a short
+// form that posts to Formspree, which emails the enquiry to hello@oratora.co.uk.
+(function(){
+  if(typeof HTMLDialogElement==="undefined"||!window.fetch||!window.FormData) return; // fall back to plain mailto
+  var ENDPOINT="https://formspree.io/f/meakqbrl";
+  var EMAIL="hello@oratora.co.uk";
+  var d=document.createElement("dialog");
+  d.className="mail-dialog enquiry-dialog";
+  d.setAttribute("aria-labelledby","enq-title");
+  d.innerHTML=
+    '<button type="button" class="md-close" aria-label="Close">&times;</button>'+
+    '<div class="enq-body">'+
+      '<span class="eyebrow">Get in touch</span>'+
+      '<h3 id="enq-title"></h3>'+
+      '<p class="enq-lede"></p>'+
+      '<form class="enq-form" novalidate>'+
+        '<label>Name<input name="name" type="text" maxlength="100" autocomplete="name"></label>'+
+        '<label><span>Email <span class="req">(required)</span></span><input name="email" type="email" required autocomplete="email"></label>'+
+        '<label>Message<textarea name="message" rows="4" maxlength="3000"></textarea></label>'+
+        '<input type="hidden" name="enquiry">'+
+        '<input type="hidden" name="_subject">'+
+        '<input type="text" name="_gotcha" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">'+
+        '<p class="enq-error" role="alert" hidden></p>'+
+        '<button type="submit" class="btn btn-solid">Send</button>'+
+      '</form>'+
+      '<p class="enq-alt">Prefer email? <a class="enq-mail"></a> <button type="button" class="enq-copy">Copy</button></p>'+
+    '</div>'+
+    '<div class="enq-done" hidden>'+
+      '<span class="eyebrow">Thank you</span>'+
+      '<h3>Message sent.</h3>'+
+      '<p class="enq-lede">We will come back to you, usually within one working day.</p>'+
+      '<button type="button" class="btn btn-ghost enq-close2">Close</button>'+
+    '</div>';
+  document.body.appendChild(d);
+  var f=d.querySelector("form"), err=d.querySelector(".enq-error"), send=f.querySelector('[type="submit"]');
+  var body=d.querySelector(".enq-body"), done=d.querySelector(".enq-done");
+  var mail=d.querySelector(".enq-mail"); mail.textContent=EMAIL; mail.href="mailto:"+EMAIL;
+  function close(){d.close()}
+  d.querySelector(".md-close").addEventListener("click",close);
+  d.querySelector(".enq-close2").addEventListener("click",close);
+  d.addEventListener("click",function(e){if(e.target===d)close()});
+  d.querySelector(".enq-copy").addEventListener("click",function(){
+    var b=this;
+    if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(EMAIL).then(function(){b.textContent="Copied ✓"});
+  });
+  function showError(msg){err.textContent=msg;err.hidden=false}
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest('a.btn[href^="mailto:"]');
+    if(!a||d.contains(a)) return;
+    e.preventDefault();
+    var m=a.getAttribute("href").match(/subject=([^&]*)/);
+    var subject=m?decodeURIComponent(m[1]):"Website enquiry";
+    var speaker=/speaker/i.test(subject);
+    d.querySelector("#enq-title").textContent=speaker?"Book a speaker":"Work with Ana";
+    d.querySelector(".enq-lede").textContent=speaker
+      ?"Tell us about your event: the audience, the date and what you want people to leave with."
+      :"Tell us a little about you and what you are preparing for.";
+    f.message.placeholder=speaker?"Event, date, audience size, topics you have in mind":"For example: a keynote in March, media interviews, a team workshop";
+    f.enquiry.value=speaker?"Speaker":"Coaching";
+    f._subject.value=subject+" from oratora.co.uk";
+    err.hidden=true; body.hidden=false; done.hidden=true;
+    send.disabled=false; send.textContent="Send";
+    d.querySelector(".enq-copy").textContent="Copy";
+    d.showModal();
+  });
+  f.addEventListener("submit",function(e){
+    e.preventDefault(); err.hidden=true;
+    var em=f.email.value.trim();
+    if(!em||!f.email.checkValidity()){showError("Please enter a valid email address so we can reply.");f.email.focus();return}
+    send.disabled=true; send.textContent="Sending…";
+    fetch(ENDPOINT,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}})
+      .then(function(r){return r.json().catch(function(){return {}}).then(function(j){return {ok:r.ok,j:j}})})
+      .then(function(res){
+        if(res.ok){f.reset();body.hidden=true;done.hidden=false;done.querySelector("button").focus();return}
+        var msg=(res.j.errors||[]).map(function(x){var t=String(x.message||"");return (x.field?x.field.charAt(0).toUpperCase()+x.field.slice(1)+" ":"")+t.replace(/\.?$/,".")}).join(" ");
+        throw new Error(msg||"Something went wrong.");
+      })
+      .catch(function(x){
+        showError((x&&x.message&&x.message!=="Failed to fetch"?x.message+" ":"Your message could not be sent. ")+"Please email us at "+EMAIL+" instead.");
+        send.disabled=false; send.textContent="Send";
+      });
   });
 })();
